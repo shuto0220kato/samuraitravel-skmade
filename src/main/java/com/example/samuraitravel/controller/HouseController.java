@@ -24,6 +24,8 @@ import com.example.samuraitravel.security.UserDetailsImpl;
 import com.example.samuraitravel.service.HouseService;
 import com.example.samuraitravel.service.ReviewService;
 
+// ビジネスロジックをコントローラに書いてるのはどうなの？という疑問→後で調べる
+
 @Controller
 @RequestMapping("/houses")
 public class HouseController {
